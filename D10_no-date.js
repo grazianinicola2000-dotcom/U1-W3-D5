@@ -97,7 +97,7 @@ const splitMe = (string) => {
   return splitString;
 };
 
-console.log(splitMe("Ciao mi chiamo Nicola"));
+console.log("Esercizio 3:", splitMe("Ciao mi chiamo Nicola"));
 
 /* ESERCIZIO 4
   Crea una funzione chiamata "deleteOne" che riceve una stringa e un booleano come parametri.
@@ -112,7 +112,7 @@ const deleteOne = (string, bool) => {
   }
 };
 
-console.log(deleteOne("Nicola", true));
+console.log("Esercizio 4:", deleteOne("Nicola", true));
 
 /* ESERCIZIO 5
   Crea una funzione chiamata "onlyLetters" che riceve una stringa come parametro e la ritorna eliminando tutte le cifre numeriche.
@@ -124,7 +124,6 @@ const onlyLetters = (string) => {
   const numbers = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"];
   const letters = string.split("");
 
-  console.log(letters);
   for (let i = 0; i < letters.length; i++) {
     const letter = letters[i];
     if (numbers.includes(letter)) {
@@ -135,7 +134,7 @@ const onlyLetters = (string) => {
   return result;
 };
 
-console.log(onlyLetters("I have 4 dogs"));
+console.log("Esercizio 5:", onlyLetters("I have 4 dogs"));
 
 /* ESERCIZIO 6
   Crea una funzione chiamata "isThisAnEmail" che riceve una stringa come parametro e ritorna true se la stringa è un valido indirizzo email.
@@ -149,7 +148,7 @@ const isThisAnEmail = (string) => {
   }
 };
 
-console.log(isThisAnEmail("graziani.nicola2000@gmail.com"));
+console.log("Esercizio 6:", isThisAnEmail("graziani.nicola2000@gmail.com"));
 
 /* ESERCIZIO 8
   Scrivi una funzione chiamata "rollDice" che riceve un numero come parametro.
@@ -303,7 +302,7 @@ const deleteProp = (obj, property) => {
   return obj;
 };
 
-console.log(deleteProp(movies[3], "poster"));
+console.log("Esercizio 11:", deleteProp(movies[3], "poster"));
 
 /* ESERCIZIO 12
   Scrivi una funzione chiamata "newestMovie" che trova il film più recente nell'array "movies" fornito.
@@ -321,7 +320,7 @@ const newestMovie = function () {
   return newestMovie1;
 };
 
-console.log(newestMovie());
+console.log("Esercizio 12:", newestMovie());
 
 /* ESERCIZIO 13
   Scrivi una funzione chiamata countMovies che ritorna il numero di film contenuti nell'array "movies" fornito.
@@ -331,7 +330,7 @@ const countMovies = () => {
   return movies.length;
 };
 
-console.log(countMovies());
+console.log("Esercizio 13:", countMovies());
 
 /* ESERCIZIO 14
   Scrivi una funzione chiamata "onlyTheYears" che crea un array con solamente gli anni di uscita dei film contenuti nell'array "movies" fornito.
@@ -343,7 +342,7 @@ const onlyTheYears = () => {
   return movieYears;
 };
 
-console.log(onlyTheYears());
+console.log("Esercizio 14:", onlyTheYears());
 
 /* ESERCIZIO 15
   Scrivi una funzione chiamata "onlyInLastMillennium" che ritorna solamente i film prodotto nel millennio scorso contenuti nell'array "movies" fornito.
@@ -359,7 +358,7 @@ const onlyInLastMillennium = () => {
   return oldMovies;
 };
 
-console.log(onlyInLastMillennium());
+console.log("Esercizio 15:", onlyInLastMillennium());
 
 /* ESERCIZIO 16
   Scrivi una funzione chiamata "sumAllTheYears" che ritorna la somma di tutti gli anni in cui sono stati prodotti i film contenuti nell'array "movies" fornito.
@@ -373,7 +372,7 @@ const sumAllTheYears = () => {
   return sumYear;
 };
 
-console.log(sumAllTheYears());
+console.log("Esercizio 16:", sumAllTheYears());
 
 /* ESERCIZIO 17
   Scrivi una funzione chiamata "searchByTitle" che riceve una stringa come parametro e ritorna i film nell'array "movies" fornito che la contengono nel titolo.
@@ -384,7 +383,7 @@ function searchByTitle(title) {
   return result;
 }
 
-console.log(searchByTitle("Greystoke: The Legend of Tarzan, Lord of the Apes"));
+console.log("Esercizio 17:", searchByTitle("Greystoke: The Legend of Tarzan, Lord of the Apes"));
 
 /* ESERCIZIO 18
   Scrivi una funzione chiamata "searchAndDivide" che riceve una stringa come parametro e ritorna un oggetto contenente due array: "match" e "unmatch".
@@ -405,7 +404,7 @@ const searchAndDivide = (title) => {
   return result;
 };
 
-console.log(searchAndDivide("Lord"));
+console.log("Esercizio 18:", searchAndDivide("Lord"));
 
 /* ESERCIZIO 19
   Scrivi una funzione chiamata "removeIndex" che riceve un numero come parametro e ritorna l'array "movies" fornito privo dell'elemento nella posizione ricevuta come parametro.
@@ -416,7 +415,7 @@ const removeIndex = (n) => {
   return movies;
 };
 
-console.log(removeIndex(3));
+console.log("Esercizio 19:", removeIndex(3));
 
 // DOM (nota: gli elementi che selezionerai non si trovano realmente nella pagina)
 
@@ -539,40 +538,41 @@ const tree = (n) => {
 
 const isItPrime = (n) => {
   if (n % 2 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 3 && n % 3 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 5 && n % 5 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 7 && n % 7 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 11 && n % 11 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 13 && n % 13 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 17 && n % 17 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 19 && n % 19 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 23 && n % 23 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 29 && n % 29 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 31 && n % 31 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 37 && n % 37 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 41 && n % 41 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 43 && n % 43 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else if (n !== 47 && n % 47 === 0) {
-    console.log("Is it Prime?", false);
+    console.log("Esercizio 29:", n, "Is it Prime?", false);
   } else {
-    console.log("Is it Prime?", true);
+    console.log("Esercizio 29:", n, "Is it Prime?", true);
   }
 };
 
+isItPrime(42);
 // Questo non sono sicuro al 100% sia matematicamente corretto, e sicuramente non è infito, però mi sembra funzioni...
 
 /* Questo array viene usato per gli esercizi. Non modificarlo. */
