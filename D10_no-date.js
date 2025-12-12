@@ -128,7 +128,7 @@ const onlyLetters = (string) => {
   for (let i = 0; i < letters.length; i++) {
     const letter = letters[i];
     if (numbers.includes(letter)) {
-      delete letters[i];
+      letters.splice(i, 1);
     }
   }
   const result = letters.join("");
@@ -412,7 +412,7 @@ console.log(searchAndDivide("Lord"));
 */
 
 const removeIndex = (n) => {
-  delete movies[n];
+  movies.splice(n, 1);
   return movies;
 };
 
@@ -424,29 +424,62 @@ console.log(removeIndex(3));
   Scrivi una funzione per selezionare l'elemento dotato di id "container" all'interno della pagina.
 */
 
+const container = document.querySelector("#container");
+// const container = document.getElementById("container");    versione con getElementById
+
 /* ESERCIZIO 21
   Scrivi una funzione per selezionare ogni tag <td> all'interno della pagina.
 */
+
+const td = document.querySelectorAll("td");
 
 /* ESERCIZIO 22
   Scrivi una funzione che, tramite un ciclo, stampa in console il testo contenuto in ogni tag <td> all'interno della pagina.
 */
 
+const tdText = () => {
+  td.forEach((td1) => console.log(td1.innerText));
+};
+
 /* ESERCIZIO 23
   Scrivi una funzione per aggiungere un background di colore rosso a ogni link all'interno della pagina.
 */
+
+const link = document.querySelectorAll("a");
+
+const linkRedBackground = () => {
+  link.forEach((link1) => (link1.style.backgroundColor = "red"));
+};
 
 /* ESERCIZIO 24
   Scrivi una funzione per aggiungere un nuovo elemento alla lista non ordinata con id "myList".
 */
 
+const ul = document.querySelector("#myList");
+
+const addUl = () => {
+  const newLi = document.createElement("li");
+  newLi.innerText = Math.floor(Math.random() * 1000);
+  ul.appendChild(newLi);
+};
+
 /* ESERCIZIO 25
   Scrivi una funzione per svuotare la lista non ordinata con id "myList".
 */
 
+const deleteList = () => {
+  const li = document.querySelectorAll("#myList li");
+  li.forEach((x) => x.remove());
+};
+
 /* ESERCIZIO 26
   Scrivi una funzione per aggiungere ad ogni tag <tr> la classe CSS "test"
 */
+
+const addClassTest = () => {
+  const tr = document.querySelectorAll("tr");
+  tr.forEach((x) => x.classList.add("test"));
+};
 
 // [EXTRA] JS Avanzato
 
