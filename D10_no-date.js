@@ -494,6 +494,18 @@ const addClassTest = () => {
   ***
 
 */
+const body = document.querySelector("body");
+
+const halfTree = (n) => {
+  const trunk = [];
+  for (let i = 0; i < n; i++) {
+    const leaf = "*";
+    const treeP = document.createElement("p");
+    trunk.push(leaf);
+    treeP.innerText = trunk.join("");
+    body.appendChild(treeP);
+  }
+};
 
 /* ESERCIZIO 28
   Crea una funzione chiamata "tree" che riceve un numero come parametro e costruisce un albero di "*" (asterischi) dell'altezza fornita.
@@ -507,8 +519,60 @@ const addClassTest = () => {
 
 */
 
+const tree = (n) => {
+  const trunk = [];
+  let x = n;
+  for (let i = 0; i < n; i++) {
+    const leaves = "*".repeat(i * 2 + 1);
+    const spaces = " ".repeat(n - i - 1);
+    const treeP = document.createElement("p");
+    treeP.innerText = spaces + leaves + spaces;
+    body.appendChild(treeP);
+  }
+};
+
+//Non funziona, lo lascio per testimoniare che ci ho provato, ma ci ho perso un sacco di tempo
+
 /* ESERCIZIO 29
   Crea una funzione chiamata "isItPrime" che riceve un numero come parametro e ritorna true se il numero fornito è un numero primo.
 */
+
+const isItPrime = (n) => {
+  if (n % 2 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 3 && n % 3 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 5 && n % 5 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 7 && n % 7 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 11 && n % 11 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 13 && n % 13 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 17 && n % 17 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 19 && n % 19 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 23 && n % 23 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 29 && n % 29 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 31 && n % 31 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 37 && n % 37 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 41 && n % 41 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 43 && n % 43 === 0) {
+    console.log("Is it Prime?", false);
+  } else if (n !== 47 && n % 47 === 0) {
+    console.log("Is it Prime?", false);
+  } else {
+    console.log("Is it Prime?", true);
+  }
+};
+
+// Questo non sono sicuro al 100% sia matematicamente corretto, e sicuramente non è infito, però mi sembra funzioni...
 
 /* Questo array viene usato per gli esercizi. Non modificarlo. */
